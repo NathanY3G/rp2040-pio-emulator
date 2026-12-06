@@ -2,6 +2,9 @@
 
 ## Unreleased Version
 
+### Added
+- Python 3.15 to the CI build matrix.
+
 ### Removed
 - Dropped support for Python 3.10.x.
 
