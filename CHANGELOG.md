@@ -1,7 +1,9 @@
 # Changelog
 
 ## Unreleased Version
-- No changes
+
+### Removed
+- Dropped support for Python 3.10.x.
 
 ## 0.88.0 (2026-08-28)
 
