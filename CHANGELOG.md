@@ -5,6 +5,9 @@
 ### Added
 - Python 3.15 to the CI build matrix.
 
+### Changed
+- Updated dependencies used for development.
+
 ### Removed
 - Dropped support for Python 3.10.x.
 
